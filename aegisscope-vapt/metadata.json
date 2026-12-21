@@ -1,0 +1,6 @@
+{
+  "name": "AegisScope VAPT",
+  "description": "Educational platform covering Vulnerability Assessment and Penetration Testing (VAPT) methodologies, tools, vulnerabilities, ethical hacking, and compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
